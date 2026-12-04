@@ -15,6 +15,8 @@ Just gathering frontend resources as sites and some useful apps for beginner dev
 
 👉 Frontend helper site: https://codepen.io/
 
+👉 Inspect JSON responses: [BestJSON](https://bestjson.com/) - Free browser-local JSON formatting, validation and comparison without signup.
+
 👉 Your software Quora: https://stackoverflow.com/
 
 👉 Find free images here: https://unsplash.com/  |  https://www.pexels.com/  |  https://freesvg.org/
