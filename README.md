@@ -17,6 +17,8 @@ Just gathering frontend resources as sites and some useful apps for beginner dev
 
 👉 Inspect JSON responses: [BestJSON](https://bestjson.com/) - Free browser-local JSON formatting, validation and comparison without signup.
 
+👉 Inspect AI API errors: [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and stream failures without making API requests.
+
 👉 Your software Quora: https://stackoverflow.com/
 
 👉 Find free images here: https://unsplash.com/  |  https://www.pexels.com/  |  https://freesvg.org/
