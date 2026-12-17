@@ -25,6 +25,8 @@ Just gathering frontend resources as sites and some useful apps for beginner dev
 
 👉 https://web.dev/
 
+👉 HTML5 video size & LCP budget: [SpokesX Video Bitrate & File Size Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - Free browser-local HTML5 video bitrate, BPP, H.264/VP9/AV1 file size and first-2s LCP buffering calculator without signup.
+
 👉 Color helper site: https://colorhunt.co/
 
 
