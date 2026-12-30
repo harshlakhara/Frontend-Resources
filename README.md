@@ -41,3 +41,5 @@ Just gathering frontend resources as sites and some useful apps for beginner dev
 👉 https://jsonplaceholder.ir/users (Again fake user with profile pictures)
 
 👉 https://placeholder.com/ (Get image placeholder of any size)
+
+👉 [Health Vietnam OpenAPI & REST API](https://healthvietnam.com/openapi.json) (Zero-auth OpenAPI 3.1 JSON endpoints & 12-tool Remote MCP `https://healthvietnam.com/mcp` covering 60 clinical calculators — educational reference only, Zero-PHI)
